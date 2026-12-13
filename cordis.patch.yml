@@ -1,0 +1,5 @@
+# dsh-notify bundle layer: insert the browser notifier as a Loader entry.
+# The client half is discovered from package.json's dsh.client declaration.
+- insert:
+    - id: dsh-notify
+      name: dsh-notify
